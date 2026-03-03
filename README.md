@@ -1,3 +1,20 @@
+---
+language:
+  - mr
+  - en
+tags:
+  - sentence-transformers
+  - sentence-similarity
+  - semantic-search
+  - marathi
+  - marathlish
+  - code-mixed
+  - embeddings
+pipeline_tag: sentence-similarity
+library_name: sentence-transformers
+base_model: sentence-transformers/all-MiniLM-L6-v2
+---
+
 # Marathlish-MiniLM
 
 This is a **Marathlish (Marathi-English code-mixed)** sentence embedding model.
