@@ -1,4 +1,4 @@
-# Marathlish-MiniLM-v1
+# Marathlish-MiniLM
 
 This is a **Marathlish (Marathi-English code-mixed)** sentence embedding model.
 It maps "Marathlish" queries (e.g., *"Bhau paise pathvayche"*) to their English semantic equivalents (e.g., *"Money Transfer"*).
@@ -19,7 +19,7 @@ This shows how the model converts text into numbers (vectors).
 from sentence_transformers import SentenceTransformer
 
 # Load the model
-model = SentenceTransformer('anuragwagh0/marathlish-minilm-v1')
+model = SentenceTransformer('anuragwagh0/marathlish-minilm')
 
 # Encode sentences
 sentences = ["Mala loan hava ahe", "I want a loan"]
@@ -35,7 +35,7 @@ This is how you use the model to "route" user queries to the right function in y
 ```python
 from sentence_transformers import SentenceTransformer, util
 
-model = SentenceTransformer('anuragwagh0/marathlish-minilm-v1')
+model = SentenceTransformer('anuragwagh0/marathlish-minilm')
 
 # 1. Define your App's Capabilities (The "Targets")
 app_actions = [

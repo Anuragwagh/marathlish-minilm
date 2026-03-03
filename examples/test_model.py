@@ -1,7 +1,7 @@
 from sentence_transformers import SentenceTransformer, util
 
 # Load our freshly trained model
-model_path = "../output/marathlish-model-v1"
+model_path = "../output/marathlish-model"
 model = SentenceTransformer(model_path)
 
 # Test Queries

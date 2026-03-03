@@ -1,6 +1,6 @@
 from sentence_transformers import SentenceTransformer, util
 
-model = SentenceTransformer("../output/marathlish-model-v1")
+model = SentenceTransformer("../output/marathlish-model")
 
 # The "Menu" of what our app can do (Fixed targets)
 app_actions = [

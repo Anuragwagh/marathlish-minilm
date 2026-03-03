@@ -12,7 +12,7 @@ st.set_page_config(
 # Title & Description
 st.title("🤖 Marathlish Semantic Search")
 st.markdown("""
-This demo uses the **Marathlish-MiniLM-v1** model to understand code-mixed Marathi-English queries.
+This demo uses the **Marathlish-MiniLM** model to understand code-mixed Marathi-English queries.
 Type a sentence in Marathlish (e.g., *'Paise pathvayche ahet'*) and it will find the closest English match.
 """)
 
@@ -22,10 +22,10 @@ def load_model():
     # Load from the local path or from Hugging Face based on availability
     try:
         # Try loading from local path first (for development)
-        return SentenceTransformer('../output/marathlish-model-v1')
+        return SentenceTransformer('../output/marathlish-model')
     except:
         # Fallback to Hugging Face Hub (for deployment)
-        return SentenceTransformer('anuragwagh0/marathlish-minilm-v1') 
+        return SentenceTransformer('anuragwagh0/marathlish-minilm') 
 
 model = load_model()
 
@@ -102,4 +102,4 @@ if st.button("Search Meaning") or query:
                 st.progress(max(0.0, min(1.0, score)))
 
 st.markdown("---")
-st.markdown("Developed by **Anurag Wagh** | Powered by [Marathlish-MiniLM-v1](https://huggingface.co/anuragwagh0/marathlish-minilm-v1)")
+st.markdown("Developed by **Anurag Wagh** | Powered by [Marathlish-MiniLM](https://huggingface.co/anuragwagh0/marathlish-minilm)")

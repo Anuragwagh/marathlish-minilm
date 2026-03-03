@@ -5,7 +5,7 @@ import os
 # CONFIGURATION
 # ==========================================
 HF_USERNAME_DEFAULT = "anuragwagh0"
-MODEL_NAME = "marathlish-minilm-v1"
+MODEL_NAME = "marathlish-minilm"
 
 hf_user = input(f"Enter your Hugging Face username (Default: {HF_USERNAME_DEFAULT}): ")
 if not hf_user:
@@ -31,7 +31,7 @@ except Exception as e:
 print("\nUploading Model Files (from ./output)...")
 api = HfApi()
 api.upload_folder(
-    folder_path="./output/marathlish-model-v1",
+    folder_path="./output/marathlish-model",
     repo_id=REPO_ID,
     repo_type="model",
     token=TOKEN

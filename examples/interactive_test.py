@@ -2,7 +2,7 @@ from sentence_transformers import SentenceTransformer, util
 import os
 
 # Load the model
-model_path = "../output/marathlish-model-v1"
+model_path = "../output/marathlish-model"
 if not os.path.exists(model_path):
     print("Model not found! Please run train.py first.")
     exit()

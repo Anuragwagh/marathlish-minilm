@@ -5,7 +5,7 @@ import os
 
 # 1. Configuration
 MODEL_NAME = "sentence-transformers/all-MiniLM-L6-v2"
-OUTPUT_PATH = "../output/marathlish-model-v1"
+OUTPUT_PATH = "../output/marathlish-model"
 BATCH_SIZE = 32
 NUM_EPOCHS = 1
 DATA_FILE = "../data/marathi_dataset.json"

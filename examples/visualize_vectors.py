@@ -2,7 +2,7 @@ from sentence_transformers import SentenceTransformer, util
 import numpy as np
 
 # Load the model
-model = SentenceTransformer("../output/marathlish-model-v1")
+model = SentenceTransformer("../output/marathlish-model")
 
 print("="*60)
 print("   WHAT IS INSIDE THE MODEL? (THE VECTORS)")
